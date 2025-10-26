@@ -51,7 +51,7 @@ const Contact = () => {
           </a>
 
           <a 
-            href="https://github.com/pugazh2006"
+            href="https://github.com/PugazhTheHacker"
             target="_blank"
             rel="noopener noreferrer"
             className="group p-6 rounded-lg border border-primary/20 bg-card/50 backdrop-blur-sm card-glow hover:border-primary/50 transition-all"
@@ -62,14 +62,14 @@ const Contact = () => {
               </div>
               <div className="flex-1">
                 <h3 className="font-semibold mb-1 group-hover:text-primary transition-colors">GitHub</h3>
-                <p className="text-sm text-muted-foreground">@pugazh2006</p>
+                <p className="text-sm text-muted-foreground">@PugazhTheHacker</p>
               </div>
               <ArrowRight className="h-5 w-5 text-muted-foreground group-hover:text-primary group-hover:translate-x-1 transition-all" />
             </div>
           </a>
 
           <a 
-            href="https://linkedin.com/in/pugazhenthi-j"
+            href="https://linkedin.com/in/pugazh28"
             target="_blank"
             rel="noopener noreferrer"
             className="group p-6 rounded-lg border border-secondary/20 bg-card/50 backdrop-blur-sm card-glow hover:border-secondary/50 transition-all"

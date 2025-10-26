@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Github, Linkedin, Mail, Phone, MapPin } from "lucide-react";
-import profileImg from "@/assets/profile.jpg";
+import profileImg from "@/assets/profile.png"
 
 const Hero = () => {
   return (
@@ -97,7 +97,7 @@ const Hero = () => {
               <Github className="h-6 w-6" />
             </a>
             <a 
-              href="https://linkedin.com/in/pugazhenthi-j" 
+              href="https://linkedin.com/in/pugazh28" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-3 rounded-lg border border-secondary/30 hover:bg-secondary/5 hover:border-secondary transition-all card-glow"

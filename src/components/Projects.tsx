@@ -35,7 +35,7 @@ const projects = [
     title: "Ilanthoodhu Magazine Audit",
     icon: FileSearch,
     description: "File upload and IDOR audit for a college magazine site; demonstrated safe server-side validation and sanitization fixes.",
-    tags: ["file upload", "IDOR", "web app audit"],
+    tags: ["Student magazine", "college magazine", "web app audit"],
   },
   {
     title: "Wireshark Packet Forensics Lab",
