@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Github, Linkedin, Mail, Phone, MapPin } from "lucide-react";
+import profileImg from "@/assets/profile.jpg";
 
 const Hero = () => {
   return (
@@ -13,6 +15,14 @@ const Hero = () => {
       
       <div className="container relative z-10 px-4 py-20">
         <div className="max-w-4xl mx-auto text-center space-y-8">
+          {/* Profile Picture */}
+          <div className="flex justify-center mb-6">
+            <Avatar className="h-40 w-40 border-4 border-primary/30 shadow-lg ring-4 ring-primary/10">
+              <AvatarImage src={profileImg} alt="Pugazhenthi J" />
+              <AvatarFallback className="text-2xl bg-primary/20">PJ</AvatarFallback>
+            </Avatar>
+          </div>
+
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 backdrop-blur-sm">
             <span className="relative flex h-3 w-3">
@@ -79,7 +89,7 @@ const Hero = () => {
           {/* Social links */}
           <div className="flex items-center justify-center gap-4 pt-8">
             <a 
-              href="https://github.com/pugazh2006" 
+              href="https://github.com/PugazhTheHacker" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-3 rounded-lg border border-primary/30 hover:bg-primary/5 hover:border-primary transition-all card-glow"

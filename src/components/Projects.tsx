@@ -8,7 +8,7 @@ const projects = [
     icon: Package,
     description: "Web passive scanner & recon tool — SSL/header analysis, subdomain enumeration, WAF fingerprinting, HTML/XML reports; PyPI-packaged, lightweight Python3 codebase.",
     tags: ["passive recon", "subdomain enumeration", "WAF", "SSL", "PyPI"],
-    link: "https://github.com/pugazh2006",
+    link: "https://github.com/PugazhTheHacker/Webpys",
     featured: true,
   },
   {
@@ -16,7 +16,7 @@ const projects = [
     icon: Smartphone,
     description: "Terminal tool to automate adb pair + adb connect for wireless Android debugging; minimal dependencies, attacker-friendly for mobile pentesting labs.",
     tags: ["adb", "wireless debugging", "mobile pentesting", "CLI"],
-    link: "https://github.com/pugazh2006",
+    link: "https://github.com/PugazhTheHacker/Android-Wireless-Debugging-2025",
     featured: true,
   },
   {
